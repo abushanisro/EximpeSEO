@@ -1,0 +1,425 @@
+{
+  "summary": {
+    "total_pages_analyzed": 7514,
+    "critical_issues_count": 7196,
+    "high_opportunity_pages": 10,
+    "zero_contextual_links": 7455,
+    "avg_contextual_links": 0.01,
+    "avg_content_words": 174.89,
+    "avg_opportunity_score": 54.58
+  },
+  "content_quality_distribution": {
+    "HIGH": 2545,
+    "THIN": 4920,
+    "MEDIUM": 49
+  },
+  "page_type_distribution": {
+    "homepage": 3,
+    "other": 7498,
+    "blog-article": 13
+  },
+  "top_priority_pages": [
+    {
+      "url": "https://eximpe.com/",
+      "opportunity_score": 75,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 407 words",
+      "actions": [
+        "\ud83d\udea8 ADD 4 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/",
+      "opportunity_score": 75,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 106 words",
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "\ud83d\udcdd HOMEPAGE CONTENT: Expand beyond 106 words for better context",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/?ref=eximpe-blog.ghost.io",
+      "opportunity_score": 75,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 407 words",
+      "actions": [
+        "\ud83d\udea8 ADD 4 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/kb/article/7/faq-collecting-payments-from-india-for-oidar-services",
+      "opportunity_score": 70,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 430 words",
+      "actions": [
+        "\ud83d\udea8 ADD 4 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/kb/article/1/how-to-create-account",
+      "opportunity_score": 70,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 334 words",
+      "actions": [
+        "\ud83d\udea8 ADD 3 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/kb/article/6/uploading-invoices-to-eximpe-account",
+      "opportunity_score": 70,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 255 words",
+      "actions": [
+        "\ud83d\udea8 ADD 2 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/kb/article/4/pacb-cut-off-time-and-settlement-guidelines",
+      "opportunity_score": 70,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 387 words",
+      "actions": [
+        "\ud83d\udea8 ADD 3 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/kb/article/3/creating-and-sharing-invoices-with-eximpe",
+      "opportunity_score": 70,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 343 words",
+      "actions": [
+        "\ud83d\udea8 ADD 3 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/kb/article/5/receiving-payments-via-eximpe",
+      "opportunity_score": 70,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 191 words",
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/kb/article/8/faq-gst-requirements-for-cross-border-b2c-shipments-into-india",
+      "opportunity_score": 70,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 397 words",
+      "actions": [
+        "\ud83d\udea8 ADD 3 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/blog/blog/how-to-file-lut-in-gst-portal-online",
+      "opportunity_score": 67,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 1013 words",
+      "actions": [
+        "\ud83d\udea8 ADD 10 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/blog/blog/what-is-lut",
+      "opportunity_score": 57,
+      "primary_issue": "LINK GAP: Need 12 more contextual links (1/13)",
+      "actions": [
+        "\u2696\ufe0f LINK BALANCE: 6 external vs 1 contextual",
+        "\u26a0\ufe0f ADD 12 MORE LINKS: Currently 1/13",
+        "\ud83d\udccd SPECIFIC IDEAS: Link to mentioned cryptocurrencies | Reference related news articles"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/blog/blog/how-to-download-lut-certificate-acknowledgement-gst",
+      "opportunity_score": 57,
+      "primary_issue": "LINK GAP: Need 13 more contextual links (1/14)",
+      "actions": [
+        "\u2696\ufe0f LINK BALANCE: 7 external vs 1 contextual",
+        "\u26a0\ufe0f ADD 13 MORE LINKS: Currently 1/14",
+        "\ud83d\udccd SPECIFIC IDEAS: Link to mentioned cryptocurrencies | Reference related news articles"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/blog/blog/understanding-lut-number",
+      "opportunity_score": 57,
+      "primary_issue": "LINK GAP: Need 8 more contextual links (1/9)",
+      "actions": [
+        "\u2696\ufe0f LINK BALANCE: 7 external vs 1 contextual",
+        "\u26a0\ufe0f ADD 8 MORE LINKS: Currently 1/9",
+        "\ud83d\udccd SPECIFIC IDEAS: Link to mentioned cryptocurrencies | Reference related news articles"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/blog/taxation-compliance/understanding-lut-number",
+      "opportunity_score": 57,
+      "primary_issue": "LINK GAP: Need 8 more contextual links (1/9)",
+      "actions": [
+        "\u2696\ufe0f LINK BALANCE: 7 external vs 1 contextual",
+        "\u26a0\ufe0f ADD 8 MORE LINKS: Currently 1/9",
+        "\ud83d\udccd SPECIFIC IDEAS: Link to mentioned cryptocurrencies | Reference related news articles"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/blog/taxation-compliance/what-is-lut",
+      "opportunity_score": 57,
+      "primary_issue": "LINK GAP: Need 12 more contextual links (1/13)",
+      "actions": [
+        "\u2696\ufe0f LINK BALANCE: 6 external vs 1 contextual",
+        "\u26a0\ufe0f ADD 12 MORE LINKS: Currently 1/13",
+        "\ud83d\udccd SPECIFIC IDEAS: Link to mentioned cryptocurrencies | Reference related news articles"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/newsroom",
+      "opportunity_score": 55,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 119 words",
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/redressal-policy",
+      "opportunity_score": 55,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 469 words",
+      "actions": [
+        "\ud83d\udea8 ADD 4 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/sign-up?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=homepage",
+      "opportunity_score": 55,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 80 words",
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/login",
+      "opportunity_score": 55,
+      "primary_issue": "CRITICAL GAP: Zero contextual links in 66 words",
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    }
+  ],
+  "critical_issues": [
+    {
+      "url": "https://eximpe.com/",
+      "issue": "CRITICAL GAP: Zero contextual links in 407 words",
+      "link_gap": 4,
+      "actions": [
+        "\ud83d\udea8 ADD 4 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/newsroom",
+      "issue": "CRITICAL GAP: Zero contextual links in 119 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/redressal-policy",
+      "issue": "CRITICAL GAP: Zero contextual links in 469 words",
+      "link_gap": 4,
+      "actions": [
+        "\ud83d\udea8 ADD 4 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/sign-up?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=homepage",
+      "issue": "CRITICAL GAP: Zero contextual links in 80 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/login",
+      "issue": "CRITICAL GAP: Zero contextual links in 66 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/swift-code-finder",
+      "issue": "CRITICAL GAP: Zero contextual links in 157 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/login?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=homepage",
+      "issue": "CRITICAL GAP: Zero contextual links in 66 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/privacy-policy",
+      "issue": "CRITICAL GAP: Zero contextual links in 611 words",
+      "link_gap": 6,
+      "actions": [
+        "\ud83d\udea8 ADD 6 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/invoice-generator",
+      "issue": "CRITICAL GAP: Zero contextual links in 195 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://support.eximpe.com/",
+      "issue": "CRITICAL GAP: Zero contextual links in 106 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "\ud83d\udcdd HOMEPAGE CONTENT: Expand beyond 106 words for better context",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/request-demo",
+      "issue": "CRITICAL GAP: Zero contextual links in 87 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/global-collection",
+      "issue": "CRITICAL GAP: Zero contextual links in 611 words",
+      "link_gap": 6,
+      "actions": [
+        "\u2696\ufe0f LINK BALANCE: 12 external links but zero contextual",
+        "\ud83d\udea8 ADD 6 CONTEXTUAL LINKS: Zero internal links in content body",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/hscode-finder",
+      "issue": "CRITICAL GAP: Zero contextual links in 155 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/currency-converter",
+      "issue": "CRITICAL GAP: Zero contextual links in 231 words",
+      "link_gap": 2,
+      "actions": [
+        "\ud83d\udea8 ADD 2 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/blog",
+      "issue": "CRITICAL GAP: Zero contextual links in 436 words",
+      "link_gap": 4,
+      "actions": [
+        "\ud83d\udea8 ADD 4 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/terms-and-conditions",
+      "issue": "CRITICAL GAP: Zero contextual links in 1110 words",
+      "link_gap": 11,
+      "actions": [
+        "\ud83d\udea8 ADD 11 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://eximpe.com/about-eximpe",
+      "issue": "CRITICAL GAP: Zero contextual links in 90 words",
+      "link_gap": 1,
+      "actions": [
+        "\u2696\ufe0f LINK BALANCE: 22 external links but zero contextual",
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/login?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=currency-converter",
+      "issue": "CRITICAL GAP: Zero contextual links in 66 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/sign-up",
+      "issue": "CRITICAL GAP: Zero contextual links in 80 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    },
+    {
+      "url": "https://app.eximpe.com/auth/login?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=about-eximpe",
+      "issue": "CRITICAL GAP: Zero contextual links in 66 words",
+      "link_gap": 1,
+      "actions": [
+        "\ud83d\udea8 ADD 1 CONTEXTUAL LINKS: Zero internal links in content body",
+        "No additional actions needed",
+        "Consider content expansion"
+      ]
+    }
+  ]
+}

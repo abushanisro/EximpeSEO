@@ -1,0 +1,185 @@
+{
+  "total_clusters": 15,
+  "cluster_distribution": [
+    {
+      "cluster_id": 0,
+      "page_count": 2026,
+      "percentage": 27.18,
+      "sample_urls": [
+        "https://app.eximpe.com/auth/sign-up?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=homepage",
+        "https://app.eximpe.com/auth/sign-up",
+        "https://app.eximpe.com/auth/sign-up?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=about-eximpe",
+        "https://app.eximpe.com/auth/sign-up?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=global-collection",
+        "https://app.eximpe.com/auth/sign-up?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=terms-and-conditions"
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "page_count": 1712,
+      "percentage": 22.96,
+      "sample_urls": [
+        "https://app.eximpe.com/auth/login",
+        "https://app.eximpe.com/auth/login?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=homepage",
+        "https://app.eximpe.com/auth/login?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=currency-converter",
+        "https://app.eximpe.com/auth/login?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=about-eximpe",
+        "https://app.eximpe.com/auth/login?utm_source=online&utm_medium=website&utm_campaign=website_lead&utm_term=invoice-generator"
+      ]
+    },
+    {
+      "cluster_id": 11,
+      "page_count": 412,
+      "percentage": 5.53,
+      "sample_urls": [
+        "https://eximpe.com/invoice-generator",
+        "https://eximpe.com/blog/blog/what-is-lut",
+        "https://support.eximpe.com/id/signup?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jLuowOMdY4pcsvz0QGukQJv-zf_Lo6MU-jkykr8GL5JK2rjseWy3W0ZT0SjF8sHX5oh5DbAj_0IUWhtZ-dfJgQJI-VdJCc4F2YTmFMhPlsj806s3cOKpeEiyGN5OaFVbQNctS89fzxT7Dpj_GZ6_sV0LPzrFmDBxIbrUmpqhGN8lSgY09bYS6opo7HbgXeXD_jhPPljMaA1YQh_W_D9vIK6uPgP1uESOMQPNr36olkf6FsSFAGyqo9_bZWIyYq38yt6cOXh4ABS_chmkSsf2be6",
+        "https://support.eximpe.com/id/forgotpassword?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jJ10084j_6IlLH6vsnKLorREKwtA6e62WYSQxszM17toTSTdpMX5lXPZHWteHNm6YWrgeIWxWchCUb6yKNN5iKDkH0yKenUyFNuniS4payQ9ae0xgn6V---J1EKp3qnL4U1TmgXlsHpLqOHkGzGHwMiXEo7P3xXMxfOWx7WryzBG94qBJGj47iggoZzc0XI2JX3Jwh5RgxrVHERdBpDYR6ziJwhgcygvqVPqhSY7h9ECdolyMZohHCb9hYRatHeQr6GV5nA7SQLR2rEwv3apC9HyDH2b2iJ0CE5xcF9mmrDKw",
+        "https://support.eximpe.com/id/signup?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jKpaYV1JfVWzmAgnOwKntf7QaczuaUQXDdCIr_r_kphcH-34qqbt_msvNxj3lBf5gYC7O80YubTz419eAkGPfkiQQjhEWYjzmYOtGrehvxIZQRqkl8mwZLsTok_kU271f2A7QOClaIdcfToWzo689VF6DVVxA0_R9wByZS58yg_l5Wfc7jjK53-2OEa3vrnvFpP2bC_cHS90fnsH1JpoK-A2AWCRnT5Kss3-Pij_kMeb-jEXtM0gxZalEfFoyjrikBqwejG7Eoa766fPCmF-MQ4AhiJFpf_-MfxUaeBlaAt-Q"
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "page_count": 351,
+      "percentage": 4.71,
+      "sample_urls": [
+        "https://eximpe.com/privacy-policy",
+        "https://eximpe.com/hscode-finder",
+        "https://eximpe.com/swift-code-finder/indonesia/BMRIIDJASTL",
+        "https://eximpe.com/swift-code-finder/singapore/WATPSGS2",
+        "https://eximpe.com/swift-code-finder/bank/canara_bank"
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "page_count": 334,
+      "percentage": 4.48,
+      "sample_urls": [
+        "https://eximpe.com/blog",
+        "https://support.eximpe.com/kb/article/1/how-to-create-account",
+        "https://support.eximpe.com/kb/article/3/creating-and-sharing-invoices-with-eximpe",
+        "https://support.eximpe.com/kb/article/8/faq-gst-requirements-for-cross-border-b2c-shipments-into-india",
+        "https://eximpe.com/swift-code-finder/paraguay"
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "page_count": 288,
+      "percentage": 3.86,
+      "sample_urls": [
+        "https://eximpe.com/terms-and-conditions",
+        "https://eximpe.com/blog/blog/how-to-download-lut-certificate-acknowledgement-gst",
+        "https://support.eximpe.com/kb/article/4/pacb-cut-off-time-and-settlement-guidelines",
+        "https://support.eximpe.com/kb/article/5/receiving-payments-via-eximpe",
+        "https://eximpe.com/blog/blog/how-to-file-lut-in-gst-portal-online"
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "page_count": 281,
+      "percentage": 3.77,
+      "sample_urls": [
+        "https://support.eximpe.com/account/login?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jKpaYV1JfVWzmAgnOwKntf7QaczuaUQXDdCIr_r_kphcH-34qqbt_msvNxj3lBf5gYC7O80YubTz419eAkGPfkiQQjhEWYjzmYOtGrehvxIZQRqkl8mwZLsTok_kU271f2A7QOClaIdcfToWzo689VF6DVVxA0_R9wByZS58yg_l5Wfc7jjK53-2OEa3vrnvFpP2bC_cHS90fnsH1JpoK-A2AWCRnT5Kss3-Pij_kMeb-jEXtM0gxZalEfFoyjrikBqwejG7Eoa766fPCmF-MQ4AhiJFpf_-MfxUaeBlaAt-Q",
+        "https://support.eximpe.com/account/login?ReturnUrl=%2F",
+        "https://support.eximpe.com/account/login?ReturnUrl=",
+        "https://support.eximpe.com/account/account-activation?returnUrl=https%3A%2F%2Fsupport.bolddesk.com%2Fkb%2Farticle%2F255%2Fhow-to-configure-support-email-channel",
+        "https://support.eximpe.com/account/login?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jIEjdzjMDVxRIH6E2Gj3IV6ft4EFKNmFTmoJPMzmr2Q5bbKYdD3aFrtaP4SpvBO5nvOryCAf7PzDzScgQN02cDacD1C57mMGoLyK0vfnpSBA4AzSycgPNVVFMiWGRkWYrZqUfwCALufUCETzEslnq2qF29ueAic0-RJAU_2uojqvyWLGfHfXgkrZPmWcwnf85pTrgvc3A2SVLQF8AVlIBGzmCcIA9L0T98csV9bmxZdei89OkRgqynQL82zuVK_uLfH_3lb6Z2IkyXBi8z8BDuz"
+      ]
+    },
+    {
+      "cluster_id": 14,
+      "page_count": 281,
+      "percentage": 3.77,
+      "sample_urls": [
+        "https://eximpe.com/",
+        "https://eximpe.com/redressal-policy",
+        "https://support.eximpe.com/",
+        "https://eximpe.com/?ref=eximpe-blog.ghost.io",
+        "https://support.eximpe.com/kb"
+      ]
+    },
+    {
+      "cluster_id": 13,
+      "page_count": 278,
+      "percentage": 3.73,
+      "sample_urls": [
+        "https://eximpe.com/newsroom",
+        "https://support.eximpe.com/kb/article/6/uploading-invoices-to-eximpe-account",
+        "https://support.eximpe.com/kb/category/2",
+        "https://eximpe.com/swift-code-finder/brazil/BDMGBRRB",
+        "https://eximpe.com/swift-code-finder/singapore/MMETSGSG"
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "page_count": 266,
+      "percentage": 3.57,
+      "sample_urls": [
+        "https://eximpe.com/request-demo",
+        "https://eximpe.com/swift-code-finder/bank/banco_do_brasil_s.a.",
+        "https://eximpe.com/swift-code-finder/cyprus/XCYSCY2N",
+        "https://eximpe.com/swift-code-finder/bank/jsc_kredobank_(formerly_jsc_kredyt_bank(ukraina))",
+        "https://eximpe.com/swift-code-finder/bank/competrol_international_investments_private_limited"
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "page_count": 260,
+      "percentage": 3.49,
+      "sample_urls": [
+        "https://support.eximpe.com/kb/article/7/faq-collecting-payments-from-india-for-oidar-services",
+        "https://support.eximpe.com/kb/category/3",
+        "https://support.eximpe.com/id/login?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jJ10084j_6IlLH6vsnKLorREKwtA6e62WYSQxszM17toTSTdpMX5lXPZHWteHNm6YWrgeIWxWchCUb6yKNN5iKDkH0yKenUyFNuniS4payQ9ae0xgn6V---J1EKp3qnL4U1TmgXlsHpLqOHkGzGHwMiXEo7P3xXMxfOWx7WryzBG94qBJGj47iggoZzc0XI2JX3Jwh5RgxrVHERdBpDYR6ziJwhgcygvqVPqhSY7h9ECdolyMZohHCb9hYRatHeQr6GV5nA7SQLR2rEwv3apC9HyDH2b2iJ0CE5xcF9mmrDKw",
+        "https://support.eximpe.com/id/login?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jJNnEyop-Yi6LBn7wdrrD8rZ0pTAaXy7Ysr-3MvPIUhuAee5EfR1jMqj09FRe1dQ21dwc7byq037D_vVb0GHkvN8CZTqgzIrOf8AiuzQH8nvW4eUWbFsobSlVOBsEYNjBRd6Z2VTEYe4gJRYiPn_cXVPUH0oPHWoWIrOxc_wgzEyGrPNnjXBMmioIue4vy8xY_qDjPdSG_OW5trOoce9O4FwFgZY1VIVpeG7N0OZ3WpK091Sjr9X5QeyOT0cZSw_haZTERYsfzg-1TjGnEQ-AAeDJmW1pyG-IKxOwOLTrsEvSMvc2bKItkUXm5X14RbSQnFbPPloiZNFOeVGod4Zhfh",
+        "https://support.eximpe.com/id/login?ReturnUrl=%2Fid%2Fconnect%2Fauthorize%2Fcallback%3Fclient_id%3D14da53e04d2dad770eccf8471c640eee%26scope%3Dopenid%20profile%20customer.ai.integration.api%26response_type%3Dcode%26redirect_uri%3Dhttps%3A%2F%2Fsupport.eximpe.com%2Fcallback%26state%3DCfDJ8JxIq9gUIf5Ju6LQ7v973jIijHg1d653DA_F2t3Q9jDFMBrF2jdACZlJRz22NBoklnab03oQMzvqDX4qqEv6LRMpCmjfe5d-0SGK_WoQXmDP50djRbz67RWzCyjEus-a0AKnJPs9VbE9kNdbSloMhrlXIB0ytWe_hta-YADI8jA3eRN7viWN_F1-1SP8ZP8IfvYgLiN-h7_Mgvi1PS_LBmrXOWo8HOAFAActYUi-xXdkX9Y-iybUUGcEg4dGUIdF5jL05ch2SaUtcvAOo2lJGTZw8mVyuJ05Fu6Zjgv23Vg9ihYstWoXgJUrybuMw5YwVX7m7nn5dmXVnkKt4kmmBac"
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "page_count": 246,
+      "percentage": 3.3,
+      "sample_urls": [
+        "https://eximpe.com/swift-code-finder",
+        "https://eximpe.com/global-collection",
+        "https://eximpe.com/blog/blog/understanding-lut-number",
+        "https://support.eximpe.com/id/account-activation?ReturnUrl=%2F",
+        "https://support.eximpe.com/id/account-activation"
+      ]
+    },
+    {
+      "cluster_id": 12,
+      "page_count": 246,
+      "percentage": 3.3,
+      "sample_urls": [
+        "https://eximpe.com/newsroom/eximpe-secures-rbi-pa-cb-in-principle-licence-to-build-cross-border-payments-infrastructure-for-asian-emerging-markets",
+        "https://eximpe.com/swift-code-finder/bank/pershyi_depozytarnyi_alliance,_llc",
+        "https://eximpe.com/swift-code-finder/bank/joint_stock_company_unex_bank",
+        "https://eximpe.com/swift-code-finder/indonesia/BKIDIDJA",
+        "https://eximpe.com/swift-code-finder/brazil/DABEBRSXROB"
+      ]
+    },
+    {
+      "cluster_id": 1,
+      "page_count": 237,
+      "percentage": 3.18,
+      "sample_urls": [
+        "https://eximpe.com/currency-converter",
+        "https://eximpe.com/swift-code-finder/singapore/KOEXSGSG",
+        "https://eximpe.com/swift-code-finder/cambodia/VBLCKHPP",
+        "https://eximpe.com/swift-code-finder/ukraine/FUIBUA2XDNI",
+        "https://eximpe.com/swift-code-finder/singapore/MACQSGSG"
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "page_count": 237,
+      "percentage": 3.18,
+      "sample_urls": [
+        "https://eximpe.com/contact-us",
+        "https://eximpe.com/about-eximpe",
+        "https://eximpe.com/swift-code-finder/bank/societe_anonyme_des_bains_de_mer_et_du_cercle_des_etrangers_a_monaco",
+        "https://eximpe.com/swift-code-finder/singapore/IBKRSGSG",
+        "https://eximpe.com/swift-code-finder/bank/lolc_(cambodia)_plc."
+      ]
+    }
+  ]
+}
